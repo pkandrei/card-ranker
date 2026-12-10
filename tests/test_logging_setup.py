@@ -31,6 +31,7 @@ def test_repeated_calls_attach_one_handler():
 
     assert len(handler) == 1
 
+
 def test_create_app_configures_logging_before_the_version_lookup(monkeypatch, capsys):
     def fake_get_version():
         logging.getLogger("app.version").warning("test warning")
